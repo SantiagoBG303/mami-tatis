@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Para Mi Rabanito 💖</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- 🎶 Música de fondo y botón -->
+  <audio id="bg-music" src="musica.mp3" loop></audio>
+  <button id="music-btn" class="music-btn">🎵</button>
+
+  <!-- 💞 Corazones flotantes -->
+  <div id="heart-bg"></div>
+
+  <!-- 🌸 SECCIÓN 1: INICIO -->
+  <section id="inicio" class="section active fade-in">
+    <div class="content">
+      <img src="foto1.jpg" alt="Foto principal" class="main-photo" />
+      <h1>🌸 Para Ti, Mi Querido Rabanito 🌸</h1>
+      <p>
+        Hoy quiero regalarte algo distinto, algo que combine mis palabras con un poquito de magia, de color y de amor.  
+        Esta página está hecha solo para ti, mi ma hermosa, mi mami, mi rabanito que alegra el mundo. 💕
+      </p>
+      <button id="start-btn" class="btn">DALE AQUI MAMI 💫</button>
+    </div>
+  </section>
+
+  <!-- 🌷 SECCIÓN 2: FRASES -->
+  <section id="phrases" class="section hidden">
+    <div class="content">
+      <h2>🌼 Palabras que te mereces 🌼</h2>
+      <p>Porque eres el corazón que late con ternura, la sonrisa que ilumina, la voz que calma. 💖</p>
+
+      <div class="phrase-box" id="phrase-box">
+        <p class="phrase">💗 Eres más que una madre, eres magia envuelta en amor.</p>
+        <p class="phrase">🌸 Cada día contigo es un abrazo de luz.</p>
+        <p class="phrase">💞 Gracias por enseñarnos que amar también es reír, cuidar y soñar.</p>
+        <p class="phrase">🌷 Tu presencia hace que el mundo se sienta en casa.</p>
+      </div>
+
+      <button id="to-gallery" class="btn">Continuar 💕</button>
+    </div>
+  </section>
+
+  <!-- 🌺 SECCIÓN 3: GALERÍA -->
+  <section id="gallery" class="section hidden">
+    <div class="content">
+      <h2>📸 Recuerdos que florecen 📸</h2>
+      <p>Pequeños momentos que guardan grandes emociones. 🌼</p>
+
+      <div class="photo-gallery">
+        <img src="image.png" alt="Foto 1" class="gallery-photo" />
+        <img src="foto2.jpg" alt="Foto 2" class="gallery-photo" />
+        <img src="foto3.jpg" alt="Foto 3" class="gallery-photo" />
+      </div>
+
+      <button id="to-hearts" class="btn">Siguiente 💫</button>
+    </div>
+  </section>
+
+  <!-- 💖 SECCIÓN 4: CORAZONES INTERACTIVOS -->
+  <section id="hearts" class="section hidden">
+    <div class="content">
+      <h2>💞 Cada corazón guarda un mensaje 💞</h2>
+      <p>Haz clic en los corazones y descubre lo que siento por ti. 💌</p>
+
+      <div class="heart-container" id="heart-container">
+        <span class="heart">💖</span>
+        <span class="heart">💗</span>
+        <span class="heart">💞</span>
+        <span class="heart">💕</span>
+        <span class="heart">💘</span>
+        <span class="heart">💝</span>
+      </div>
+
+      <div class="quote-box" id="quote-box"></div>
+
+      <button id="to-letter" class="btn">Leer mi carta 🌷</button>
+    </div>
+  </section>
+
+  <!-- 🌻 SECCIÓN 5: CARTA FINAL -->
+  <section id="letter" class="section hidden">
+    <div class="content">
+      <h2>🌸 Una Carta para Ti 🌸</h2>
+      <div class="letter">
+        <p>
+          Ma, mami, rabanito lindo 💖  
+          Hoy quise hacerte algo diferente. Algo que puedas mirar y sentir que estás en el centro de mi mundo,  
+          porque lo estás.  
+        </p>
+        <p>
+          Gracias por tanto amor, por tantas risas, por cada regaño con cariño y cada consejo lleno de luz.  
+          No hay palabra que describa todo lo que vales.  
+          Eres mi inspiración, mi calma y mi hogar. 🌷
+        </p>
+        <p>
+          Ojalá esta página te robe una sonrisa,  
+          y te recuerde que te amamos infinito,  
+          más allá del tiempo, más allá de las estrellas. ✨
+        </p>
+      </div>
+      <button id="to-dreams" class="btn">Seguir soñando 🌈</button>
+    </div>
+  </section>
+
+  <!-- 🌠 SECCIÓN 6: JUEGO DE LOS DESEOS -->
+  <section id="dreams" class="section hidden">
+    <div class="content">
+      <h2>🌠 El juego de los deseos 🌠</h2>
+      <p>Toca las estrellas fugaces y deja que tus deseos brillen en el cielo. 🌌</p>
+
+      <div class="star-container" id="star-container">
+        <span class="star">⭐</span>
+        <span class="star">🌟</span>
+        <span class="star">💫</span>
+        <span class="star">✨</span>
+        <span class="star">🌠</span>
+        <span class="star">🌟</span>
+      </div>
+
+      <div class="wish-box" id="wish-box"></div>
+
+      <button id="to-thanks" class="btn">Seguir 💕</button>
+    </div>
+  </section>
+
+  <!-- 💐 SECCIÓN 7: AGRADECIMIENTOS -->
+  <section id="thanks" class="section hidden">
+    <div class="content">
+      <h2>💐 Gracias por todo 💐</h2>
+      <p>
+        Gracias por ser raíz, flor y cielo.  
+        Por enseñarme a creer, a luchar y a amar sin medida.  
+        Eres mi ejemplo eterno. 🌷
+      </p>
+      <button id="to-secret" class="btn">Ver galería secreta 💞</button>
+    </div>
+  </section>
+
+  <!-- 💞 SECCIÓN 8: GALERÍA SECRETA -->
+  <section id="secret" class="section hidden">
+    <div class="content">
+      <h2>💞 Momentos especiales 💞</h2>
+      <div class="photo-gallery">
+        <img src="foto5.jpg" alt="Foto 5" class="gallery-photo" />
+        <img src="foto6.jpg" alt="Foto 6" class="gallery-photo" />
+        <img src="foto7.jpg" alt="Foto 7" class="gallery-photo" />
+        <img src="foto8.jpg" alt="Foto 8" class="gallery-photo" />
+      </div>
+      <p>Recuerdos que el corazón guarda con ternura. 💖</p>
+      <button id="to-final" class="btn">Final mágico ✨</button>
+    </div>
+  </section>
+
+  <!-- 🌹 SECCIÓN 9: FINAL -->
+  <section id="final" class="section hidden">
+    <div class="content">
+      <h2>🌹 Te amo hasta el infinito 🌹</h2>
+      <p>
+        Ma, mami, rabanito…  
+        Si pudiera pedir un deseo,  
+        sería tenerte siempre cerquita,  
+        porque contigo todo tiene sentido. 💫
+      </p>
+      <p>
+        Que la vida te regale mil flores,  
+        mil risas y mil motivos para sonreír. 🌸  
+        Eres luz, eres amor, eres todo. 💖
+      </p>
+      <button id="restart-btn" class="btn">Volver al inicio 💞</button>
+    </div>
+  </section>
+
+  <!-- ✨ SCRIPT PRINCIPAL -->
+  <script>
+    // 🔸 SECCIONES
+    const sections = {
+      inicio: document.getElementById('inicio'),
+      phrases: document.getElementById('phrases'),
+      gallery: document.getElementById('gallery'),
+      hearts: document.getElementById('hearts'),
+      letter: document.getElementById('letter'),
+      dreams: document.getElementById('dreams'),
+      thanks: document.getElementById('thanks'),
+      secret: document.getElementById('secret'),
+      final: document.getElementById('final')
+    };
+
+    const buttons = {
+      start: document.getElementById('start-btn'),
+      toGallery: document.getElementById('to-gallery'),
+      toHearts: document.getElementById('to-hearts'),
+      toLetter: document.getElementById('to-letter'),
+      toDreams: document.getElementById('to-dreams'),
+      toThanks: document.getElementById('to-thanks'),
+      toSecret: document.getElementById('to-secret'),
+      toFinal: document.getElementById('to-final'),
+      restart: document.getElementById('restart-btn')
+    };
+
+    const heartBg = document.getElementById('heart-bg');
+    const heartContainer = document.getElementById('heart-container');
+    const quoteBox = document.getElementById('quote-box');
+    const bgMusic = document.getElementById('bg-music');
+    const musicBtn = document.getElementById('music-btn');
+    const starContainer = document.getElementById('star-container');
+    const wishBox = document.getElementById('wish-box');
+
+    const heartMessages = [
+      "💖 Eres mi pedacito de cielo en la tierra.",
+      "💗 Tu risa cura cualquier día gris.",
+      "💕 No hay abrazo como el tuyo, mami.",
+      "💞 Gracias por existir y llenar de amor todo lo que tocas.",
+      "💘 Mi corazón late con el tuyo, siempre.",
+      "💝 Te amo más que a todas las estrellas del universo."
+    ];
+
+    // 🌸 CAMBIO DE SECCIONES
+    function showSection(id) {
+      Object.values(sections).forEach(sec => sec.classList.add('hidden'));
+      sections[id].classList.remove('hidden');
+      sections[id].classList.add('fade-in');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // 💕 BOTONES
+    buttons.start.onclick = () => { showSection('phrases'); bgMusic.play(); };
+    buttons.toGallery.onclick = () => showSection('gallery');
+    buttons.toHearts.onclick = () => showSection('hearts');
+    buttons.toLetter.onclick = () => showSection('letter');
+    buttons.toDreams.onclick = () => showSection('dreams');
+    buttons.toThanks.onclick = () => showSection('thanks');
+    buttons.toSecret.onclick = () => showSection('secret');
+    buttons.toFinal.onclick = () => showSection('final');
+    buttons.restart.onclick = () => showSection('inicio');
+
+    // 💖 CORAZONES INTERACTIVOS
+    heartContainer.querySelectorAll('.heart').forEach((heart, index) => {
+      heart.addEventListener('click', () => {
+        const msg = document.createElement('p');
+        msg.classList.add('quote');
+        msg.textContent = heartMessages[index];
+        quoteBox.appendChild(msg);
+      });
+    });
+
+    // 🌠 JUEGO DE LOS DESEOS
+    const wishes = [
+      "💫 Que cada día encuentres una razón para sonreír.",
+      "🌟 Que el amor siempre te abrace, incluso en los días nublados.",
+      "✨ Que tus sueños sigan floreciendo como tu corazón.",
+      "🌠 Que la vida te devuelva multiplicado todo lo bueno que das.",
+      "💖 Que nunca falte la paz en tu alma ni la magia en tu mirada.",
+      "🌷 Que siempre recuerdes lo increíblemente especial que eres."
+    ];
+
+    starContainer.querySelectorAll('.star').forEach((star, index) => {
+      star.addEventListener('click', () => {
+        const wish = document.createElement('p');
+        wish.classList.add('wish');
+        wish.textContent = wishes[index];
+        wishBox.appendChild(wish);
+
+        star.style.transform = 'scale(1.5) rotate(15deg)';
+        star.style.filter = 'drop-shadow(0 0 10px gold)';
+        setTimeout(() => {
+          star.style.transform = 'scale(1)';
+          star.style.filter = 'none';
+        }, 800);
+      });
+    });
+
+    // 🎶 MÚSICA
+    musicBtn.onclick = () => {
+      if (bgMusic.paused) {
+        bgMusic.play();
+        musicBtn.textContent = '🔊';
+      } else {
+        bgMusic.pause();
+        musicBtn.textContent = '🎵';
+      }
+    };
+
+    // 💞 CORAZONES FLOTANTES
+    function createFloatingHeart() {
+      const heart = document.createElement('div');
+      heart.classList.add('floating-heart');
+      heart.textContent = '💗';
+      heart.style.left = Math.random() * 100 + '%';
+      heart.style.animationDuration = 5 + Math.random() * 5 + 's';
+      heartBg.appendChild(heart);
+      setTimeout(() => heart.remove(), 10000);
+    }
+    setInterval(createFloatingHeart, 700);
+  </script>
+</body>
+</html>
